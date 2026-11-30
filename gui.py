@@ -1,3 +1,4 @@
+import sys
 import pygame
 from game import PLAYER, AI  # Import PLAYER and AI, no need to import self.ROW_COUNT, self.COLUMN_COUNT
 
